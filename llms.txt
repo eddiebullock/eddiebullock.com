@@ -15,7 +15,7 @@ I work closely with [Emteq Labs](https://www.emteqlabs.com/). They make non-inva
 
 ## AI engineering at Minimal
 
-I am working on a vision-language-action model for an autonomous delivery robot. I am building the pipelines for data collection and training, fine-tuning the model for deployment, collecting synthetic data, and developing the simulation environment.
+We are building autonomous delivery bots for the road. I build the pipelines for data collection and training of our driving model and world model.
 
 Highlights:
 
