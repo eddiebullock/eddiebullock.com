@@ -30,7 +30,7 @@ Minimal: https://minimal.tech
 My work is backed by UK Research and Innovation, the Medical Research Council and the University of Cambridge.
 
 - AI Research Resource compute grant, up to £300,000: Project lead on a [UKRI government grant](https://www.minimal.tech/blog/compute-grant) awarding up to £300,000 in GPU hours on the Isambard-AI supercomputer.
-- MRC iCASE award, PhD scholarship: A Medical Research Council Industrial Collaborative Award in Science and Engineering, funding my PhD at the University of Cambridge in collaboration with industry.
+- MRC iCASE award, fully funded PhD: A Medical Research Council Industrial Collaborative Award in Science and Engineering, funding my PhD at the University of Cambridge in collaboration with industry.
 - Public Engagement Starter Fund, £4,125: Awarded by the University of Cambridge to run focus groups with the neurodivergent community, so that AI is developed safely and shaped by the people it is meant to serve.
 - MRC Flexible Funding Award, £3,925: Awarded by the Medical Research Council for exceptional training opportunities at Stanford University.
 
