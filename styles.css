@@ -554,7 +554,7 @@ html[data-theme="dark"] .reel-dot::after {
 
 .award-body .award-figure {
   margin: 0.15rem 0 0.5rem;
-  font-size: clamp(1.4rem, 9.6cqi, 1.9rem);
+  font-size: clamp(1.4rem, 8.8cqi, 1.9rem);
   font-weight: 800;
   letter-spacing: -0.025em;
   line-height: 1.15;
