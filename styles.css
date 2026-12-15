@@ -333,8 +333,7 @@ main img {
   cursor: auto;
 }
 
-.reel-slide video,
-.reel-logos {
+.reel-slide video {
   display: block;
   width: 100%;
   height: auto;
@@ -345,44 +344,6 @@ main img {
   border-radius: 0;
   object-fit: cover;
   background: #111;
-}
-
-.reel-logos {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 1.5rem;
-  padding: 0 1.25rem;
-  background: #fff;
-  border-bottom: 1px solid var(--rule);
-}
-
-.reel-logos img {
-  width: auto;
-  max-width: none;
-  max-height: none;
-  margin: 0;
-  border: 0;
-  border-radius: 0;
-}
-
-.reel-logos > img {
-  height: clamp(2rem, 7cqw, 2.9rem);
-}
-
-.reel-isambard {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.3rem;
-  color: #002f5f;
-  font-size: 0.85rem;
-  font-weight: 700;
-  line-height: 1;
-}
-
-.reel-isambard img {
-  height: clamp(2.2rem, 8cqw, 3.2rem);
 }
 
 .reel-slide p {
@@ -500,6 +461,115 @@ html[data-theme="dark"] .reel-dot::after {
   .reel-slide,
   .reel-dot::after {
     transition: none;
+  }
+}
+
+.awards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.award {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  container-type: inline-size;
+}
+
+.award-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.1rem;
+  height: 5.5rem;
+  padding: 0 1rem;
+  background: #fff;
+  border-bottom: 1px solid var(--rule);
+}
+
+.award-logos img {
+  flex: 0 1 auto;
+  width: auto;
+  min-width: 0;
+  height: 1.9rem;
+  max-width: 100%;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  object-fit: contain;
+}
+
+.award-isambard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  color: #002f5f;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.award-logos .award-isambard img {
+  height: 2.4rem;
+}
+
+.award-logos.trio {
+  gap: 0.8rem;
+}
+
+.award-logos .logo-stanford {
+  height: 1.3rem;
+}
+
+.award-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 0.9rem 1rem 1rem;
+}
+
+.award h3 {
+  margin: 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.01em;
+  line-height: 1.35;
+  opacity: 0.72;
+}
+
+.award-body p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.award-body .award-figure {
+  margin: 0.15rem 0 0.5rem;
+  font-size: clamp(1.4rem, 9.6cqi, 1.9rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+
+.award-figure span {
+  font-size: 0.55em;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+@media (max-width: 600px) {
+  .awards {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
