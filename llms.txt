@@ -19,12 +19,20 @@ We are building autonomous delivery bots for the road. I build the pipelines for
 
 Highlights:
 
-- Project lead on a UKRI government grant awarding up to £300,000 in GPU hours on the Isambard-AI supercomputer.
 - I led Minimal World Models v1. It compiles a real city into a metric 3D simulation, cheaply enough that the world is ready before the robot arrives.
-- I built the open-loop and closed-loop evaluation pipelines that score the driving model in simulation, with traffic and pedestrians, before it runs on the robot.
+- I built the open-loop and closed-loop evaluation pipelines that score the driving model in [simulation, with traffic and pedestrians](https://www.minimal.tech/blog/world-model-v02), before it runs on the robot.
 - I built the photorealism pipeline that turns the simulator into driving video, keeping the motion and the street layout so the model can train on it.
 
 Minimal: https://minimal.tech
+
+## Grants and awards
+
+My work is backed by UK Research and Innovation, the Medical Research Council and the University of Cambridge.
+
+- AI Research Resource compute grant, up to £300,000: Project lead on a [UKRI government grant](https://www.minimal.tech/blog/compute-grant) awarding up to £300,000 in GPU hours on the Isambard-AI supercomputer.
+- MRC iCASE award, PhD scholarship: A Medical Research Council Industrial Collaborative Award in Science and Engineering, funding my PhD at the University of Cambridge in collaboration with industry.
+- Public Engagement Starter Fund, £4,125: Awarded by the University of Cambridge to run focus groups with the neurodivergent community, so that AI is developed safely and shaped by the people it is meant to serve.
+- MRC Flexible Funding Award, £3,925: Awarded by the Medical Research Council for exceptional training opportunities at Stanford University.
 
 ## Writing and science communication
 
